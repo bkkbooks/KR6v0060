@@ -1,0 +1,336 @@
+canonical_identifier: bkk:krp/KR6v0060/ZW/v1
+canonical_location: https://kanripo.org/bkk/KR6v0060/ZW/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大念處經
+  identifiers:
+    krp: KR6v0060
+    cbeta: ZW05n0048
+    cbeta_old_id: ZW05n0048
+    authorityid: CA0008447
+    json_key: ZW0048
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW05/ZW05n0048.xml
+    old_id: ZW05n0048
+  edition:
+    short: ZW
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0060_000-ZW.yaml, hash: 'sha256:d3859417143c8963f46cabee5956afda6d4f5959ab96873fcfe487032cadf633'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0060_000-ZW.markers.yaml, hash: 'sha256:b0e3443fe3ed6f5faadb308cee65dc13b48edcea6cb1f6cf544fa489113839bb'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 題解
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-2
+    span:
+    - front
+    - 380
+    - 380
+  label: 譯文
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-3
+    span:
+    - front
+    - 382
+    - 382
+  label: 弁言
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-4
+    span:
+    - front
+    - 580
+    - 580
+  label: 觀身
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-5
+    span:
+    - front
+    - 582
+    - 582
+  label: 念入出息
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-6
+    span:
+    - front
+    - 1071
+    - 1071
+  label: 念身姿節
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-7
+    span:
+    - front
+    - 1306
+    - 1306
+  label: 明覺節
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-8
+    span:
+    - front
+    - 1604
+    - 1604
+  label: 厭想節
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-9
+    span:
+    - front
+    - 1958
+    - 1958
+  label: 觀四大節
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-10
+    span:
+    - front
+    - 2226
+    - 2226
+  label: 墓地觀一
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-11
+    span:
+    - front
+    - 2419
+    - 2419
+  label: 墓地觀二
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-12
+    span:
+    - front
+    - 2623
+    - 2623
+  label: 墓地觀三
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-13
+    span:
+    - front
+    - 2804
+    - 2804
+  label: 墓地觀四
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-14
+    span:
+    - front
+    - 2993
+    - 2993
+  label: 墓地觀五
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-15
+    span:
+    - front
+    - 3176
+    - 3176
+  label: 墓地觀六
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-16
+    span:
+    - front
+    - 3385
+    - 3385
+  label: 墓地觀七
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-17
+    span:
+    - front
+    - 3566
+    - 3566
+  label: 墓地觀八
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-18
+    span:
+    - front
+    - 3751
+    - 3751
+  label: 墓地觀九
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-19
+    span:
+    - front
+    - 3937
+    - 3937
+  label: 觀受
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-20
+    span:
+    - front
+    - 4333
+    - 4333
+  label: 觀心
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-21
+    span:
+    - front
+    - 4736
+    - 4736
+  label: 觀法
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-22
+    span:
+    - front
+    - 4738
+    - 4738
+  label: 五蓋
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-23
+    span:
+    - front
+    - 5329
+    - 5329
+  label: 五取蘊
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-24
+    span:
+    - front
+    - 5586
+    - 5586
+  label: 處節
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-25
+    span:
+    - front
+    - 6211
+    - 6211
+  label: 覺支
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-26
+    span:
+    - front
+    - 6870
+    - 6870
+  label: 四聖諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-27
+    span:
+    - front
+    - 6945
+    - 6945
+  label: 苦聖諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-28
+    span:
+    - front
+    - 7728
+    - 7728
+  label: 集聖諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-29
+    span:
+    - front
+    - 8235
+    - 8235
+  label: 滅聖諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-30
+    span:
+    - front
+    - 8692
+    - 8692
+  label: 道聖諦
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0060_ZW_000-mulu-31
+    span:
+    - front
+    - 9368
+    - 9368
+  label: 結語
+  type: mulu
+  level: 1
+hash: sha256:2f2f51d8740d9816ba5cf0c43e99bec0ff26c863d902aae71ab1c629d299e5d8
